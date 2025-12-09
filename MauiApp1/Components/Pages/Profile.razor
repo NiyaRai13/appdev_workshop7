@@ -1,0 +1,41 @@
+﻿@page "/profile"
+
+<div class="profile-container">
+    <h2>Student Profile</h2>
+
+    <div class="profile-card">
+        <!-- Student Photo -->
+        <div class="photo-container">
+            <img src="/images/student1.jpg"
+                 alt="Student Photo"
+                 class="student-photo" />
+        </div>
+
+        <!-- Student Information -->
+        <div class="info-container">
+            <div class="info-item">
+                <span class="label">Student Name:</span>
+                <span class="value">@studentName</span>
+            </div>
+
+            <div class="info-item">
+                <span class="label">Course Name:</span>
+                <span class="value">@courseName</span>
+            </div>
+
+            <div class="info-item">
+                <span class="label">Batch Year:</span>
+                <span class="value">@batchYear</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    // Variables storing student information
+
+    private string studentName = "Niya Rai ";
+    private string courseName = ".NET MAUI Hybrid Training";
+    private string batchYear = "2025";
+}
+
